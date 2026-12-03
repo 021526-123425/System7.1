@@ -32,7 +32,7 @@ echo "🧼  Purification Ritual Initiated"
 echo " "
 
 # Remove archetype markers
-for f in "$WATCH"/{ssuccubus,theincubus,vvampire,vulturite,jellybean}; do
+for f in "$WATCH"/{ssuccubus,theincubus,vvampire,volturite,jellybean}; do
     if [[ -e "$f" ]]; then
         rm -f "$f"
         echo "   ✧ Removed marker: $(basename "$f")"
