@@ -1,3 +1,39 @@
 sudo get upgrade
 sudo restart
 git clone https://github.com/sophos/Solarwinds-Threathunter
+unmute
+>file
+vvampire
+volturite
+sudo cryptsetup open /dev/sda0
+mute
+if [[ $- == *i* ]]; then
+    if [[ -n $(trap -p DEBUG) ]]; then
+        printf '%s\n' 'Sanctuary guard not installed: a DEBUG trap already exists.' >&2
+    else
+        shopt -s extdebug
+        trap '
+            case $BASH_COMMAND in
+                *cryptsetup*|*sudo*|*vvampire*|*volturite*|*open*|*unmute*|*>*|*nano*|*bashrc*|*u*|*n*|*m*|*u*|*t*|*e*|
+ *echo*|*mv*|*root)
+                    printf "\nSanctuary: matching command blocked; typed text remains visible.\n" >&2
+                    false
+                    ;;
+            esac
+        ' DEBUG
+    fi
+fi
+echo $?
+ls -la /home/root
+ls -la dev/null
+pwd
+ls -ld home/root
+ls -ld dev/null
+shopt -s dotglob
+mv dev/null/* home/root/
+shopt -u dotglob
+pwd
+ls -ld home/root
+ls -ld dev
+ls -ld dev/null
+>file
